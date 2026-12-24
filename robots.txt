@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nabeelmehar.github.io/ocean-game-studio/sitemap.xml
